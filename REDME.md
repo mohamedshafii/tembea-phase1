@@ -1,0 +1,2 @@
+# Tebmea kenya
+Tembea Kenya is a national domestic tourism campaign by the Kenya Tourism Board that encourages local citizens and residents to travel, explore hidden gems, and experience the cultural and natural diversity within the country
